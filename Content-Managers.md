@@ -3,10 +3,11 @@
 Content Managers generate the content that will be sent by the client and server. Both a client and a server need an assigned content manager.
 
 Currently the following content managers are supported:
+
 1. Fixed
-2. Random text
-3. Random binary
-4. Echo
+1. Random text
+1. Random binary
+1. Echo
 
 # Description
 

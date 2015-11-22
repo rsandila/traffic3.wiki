@@ -9,7 +9,7 @@
 
 ## Version 3.1.x
 
-1. Get it to work in Windows
+1. ~~Get it to work in Windows~~
 
 ## Version 3.2.x
 

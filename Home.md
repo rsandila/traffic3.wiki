@@ -1,4 +1,4 @@
-# Welcome to the traffic3 wiki!
+# Traffic Generator v3 wiki
 
 ## History
 
@@ -7,6 +7,8 @@ First there were traffic. This was around 1999/2000. Then there was newtraffic, 
 All of them are intended to generate network traffic with configurable patterns to load test firewalls, routers or networks.
 
 The code for traffic is lost, it used to be on SourceForge. Most of the code and the binary releases for newtraffic is lost, it used to be on SourceForge. I did have the latest snapshot for newtraffic and that is now on  [github](https://github.com/rsandila/newtraffic).
+
+More information on my [home page](http://robert.rsa3.com/pmwiki/pmwiki.php?n=Projects.Traffic).
 
 ## Plans
 

@@ -23,4 +23,14 @@ The `-r` or `--protocol` switch selects the protocol. The choices are
 
 For TCP the server will create one thread per client connection. For UDP the server will only create one thread independent of the number of clients.
 
-The `-t` or `--type` switch is used to select the type of data to be generated. For more information refer to [Content-Managers](Content-Managers).
+The `-t` or `--type` switch is used to select the type of data to be generated. For more information refer to [Content-Managers](Content-Managers). The meaning of `-m`, `--min`, `-a` and `--max` is also described there.
+
+The `-p` or `--port` switch is interpreted differently depending on the mode of the instance. In server mode the instance will listen on that port. In client mode it will try to connect to a server on the specified port. Please ensure that nothing else is listening on the specified port before trying to listen on it.
+
+The `-h` or `--host` switch is used only in client mode. The client will try to connect using the specified protocol on the host and port specified.
+
+The `-c` or `--count` switch is used only in client mode. It specifies the number of client threads to use to connect to a server on the specified host, port and protocol using the specified content manager.
+
+The `-i` or `--interface` switch is used only in server mode. It specifies the interface the server should listen on with the specified port. `0.0.0.0` is good enough to listen for all IPV4 connections. To listen for both IPV4 and IPV6 connections you can specify "::" and a tcp6/udp6 protocol.
+
+By default the CLI will run until any key is pressed. If it was unable to connect/listen then it will print an error messages and still wait for any key to be pressed.

@@ -13,17 +13,17 @@ If you run the CLI without any command-line parameters then it should print help
       -i, --interface    Interface IP to listen on (string [=0.0.0.0])
       -?, --help         print this message
 
-In a network architecture you generally have 1 or more clients communicating with one server. Traffic3 follows the same pattern. You have to start one instance of the CLI as server and then one or more instances of the client on the other side of the firewall/router that you are testing. The purpose of the `-o` or `--mode` switch is to select client or server mode.
+In a network architecture you generally have one or more clients communicating with one server. Traffic3 follows the same pattern. You have to start one instance of the CLI as server and then one or more instances of the client on the other side of the firewall/router that you are testing. The purpose of the `-o` or `--mode` switch is to select client or server mode.
 
 The `-r` or `--protocol` switch selects the protocol. The choices are
-* UDP4
-* UDP6
-* TCP4
-* TCP6
+* udp4
+* udp6
+* tcp4
+* tcp6
 
 For TCP the server will create one thread per client connection. For UDP the server will only create one thread independent of the number of clients.
 
-The `-t` or `--type` switch is used to select the type of data to be generated. For more information refer to [Content-Managers](Content-Managers). The meaning of `-m`, `--min`, `-a` and `--max` is also described there.
+The `-t` or `--type` switch is used to select the type of data to be generated. For more information refer to [Content-Managers](Content-Managers). The meanings of `-m`, `--min`, `-a` and `--max` are also described there.
 
 The `-p` or `--port` switch is interpreted differently depending on the mode of the instance. In server mode the instance will listen on that port. In client mode it will try to connect to a server on the specified port. Please ensure that nothing else is listening on the specified port before trying to listen on it.
 

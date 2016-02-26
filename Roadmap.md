@@ -17,5 +17,9 @@
 
 ## Version 3.3.x
 
+1. Create HTML/JavaScript UI based on REST interface
+
+## Version 3.4.x
+
 1. Build rpm and deb files
 2. Build windows installer

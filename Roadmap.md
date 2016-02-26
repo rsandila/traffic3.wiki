@@ -13,7 +13,7 @@
 
 ## Version 3.2.x
 
-1. Create REST interface
+1. ~~Create REST interface~~
 
 ## Version 3.3.x
 

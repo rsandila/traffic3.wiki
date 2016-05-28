@@ -17,9 +17,10 @@
 
 ## Version 3.3.x
 
-1. Create HTML/JavaScript UI based on REST interface
+1. ~~Create HTML/JavaScript UI based on REST interface~~
 
 ## Version 3.4.x
 
-1. Build rpm and deb files
-2. Build windows installer
+1. Build rpm 
+2. Build deb
+3. Build windows installer

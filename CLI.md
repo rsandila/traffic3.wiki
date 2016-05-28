@@ -16,6 +16,8 @@ If you run the CLI without any command-line parameters then it should print help
 
 In a network architecture you generally have one or more clients communicating with one server. Traffic3 follows the same pattern. You have to start one instance of the CLI as server and then one or more instances of the client on the other side of the firewall/router that you are testing. The purpose of the `-o` or `--mode` switch is to select client, server or rest mode.
 
+The following command will run in REST mode exposing the HTML/JS UI: `./bin/32bit/Debug/traffic3 -o rest -p 10000 -e src/main/rest-ui/`. It will listen on port 10000 on localhost (127.0.0.1).
+
 The `-r` or `--protocol` switch selects the protocol. The choices are
 * udp4
 * udp6
